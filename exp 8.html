@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile Cards</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row;
+      gap: 20px;
+      flex-wrap: wrap;
+      min-height: 350px;
+    }
+
+    .card {
+      width: 180px;
+      padding: 20px;
+      text-align: center;
+      background-color: white;
+      border: 1px solid #eee;
+      box-shadow: 0 2px 5px #ddd;
+      border-radius: 5px;
+    }
+
+    .circle {
+      width: 50px;
+      height: 50px;
+      background-color: #0875d1;
+      color: white;
+      border-radius: 50%;
+      margin: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+    }
+
+    h3 {
+      font-size: 15px;
+    }
+
+    p {
+      font-size: 12px;
+      color: gray;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="circle">JK</div>
+      <h3>Jeet Kumar</h3>
+      <p>B.Tech - CSE</p>
+      <p>Roll No: 21CS1007</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="circle">AR</div>
+      <h3>Asha Rani</h3>
+      <p>B.Tech - IT</p>
+      <p>Roll No: 21IT1012</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="circle">RK</div>
+      <h3>Rohit Kumar</h3>
+      <p>B.Tech - ECE</p>
+      <p>Roll No: 21EC1009</p>
+      <p>1st Year</p>
+    </div>
+  </div>
+</body>
+</html>
